@@ -38,3 +38,12 @@ https://github.com/krishansorout555/cse103-lab-LAB3
 - LinkedIn: https://www.linkedin.com/in/krishan-sorout-1a7541431
 - Email: 2601730336@krmu.edu.in
 
+- ### DeveloperPortfolio – Developer Ecosystem Portfolio
+
+- Created a portfolio to document my technical learning and projects.
+- Added Linux command documentation and Bash shell scripts.
+- Practiced GitHub API and REST API interaction using curl and jq.
+- Included my technical resume and semester-wise learning roadmap.
+
+GitHub Repository: [DeveloperPortfolio](https://github.com/krishansorout555/DeveloperPortfolio)
+
